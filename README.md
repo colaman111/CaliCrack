@@ -112,7 +112,7 @@ If you find this work useful, please cite:
 ```bibtex
 @misc{calicrack2026,
   title  = {Thickness-Calibrated Pavement Crack Segmentation with a Distance-Band Boundary Loss},
-  author = {CaliCrack Authors},
+  author = {Huang, Pinchao and Cai, Xingying},
   year   = {2026},
   note   = {Under review}
 }
